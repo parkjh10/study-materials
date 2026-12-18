@@ -1,11 +1,16 @@
-# Study materials (private)
+# Study materials
 
-비공개 저장소예요. 아내분 점수가 들어 있으니 공개로 바꾸지 마세요.
+## 바로 열기
+
+- [2027 교대 정시 지원 요약](gyodae/2027-gyodae-jeongsi-summary.html)
+- [OPIc AL 암기 스크립트](opic/opic-al-scripts.html)
+- [OPIc 암기·쉐도잉 듣기 세트](opic/shadowing/)
 
 | 폴더 | 파일 | 내용 | 기준일 |
 | --- | --- | --- | --- |
 | `gyodae/` | `2027-gyodae-jeongsi-summary.html` | 2027 교대 정시 지원 요약 (점수·가능선 차이, 지원 조합, 서류, 일정, 면접 연습) | 2026-12-18 |
 | `opic/` | `opic-al-scripts.md` | OPIc AL 암기 스크립트 (Who/When/Why, 롤플레이 틀, 2분 말하기, 필러, 루틴) | 2026-12-17 수업 자료까지 |
+| `opic/shadowing/` | `index.html`, `audio/` | 암기·쉐도잉 듣기 세트 (구간 반복, 속도 조절, 녹음 24개) | 2026-12-18 |
 
 ## 보는 법
 
