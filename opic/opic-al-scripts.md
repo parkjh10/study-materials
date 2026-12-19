@@ -18,6 +18,15 @@ Dec 13, 2026 · @Hoon
 - **2분 말하기 2개:** 지형 아래에 넣었어요. 14, 15번은 합성 음성이에요.
 - **6회차 필러 잇기:** 필러 부분에 넣었어요.
 
+### 12/19 업데이트: 7회차 새 자료
+
+12/19 7회차 수업 메일로 Why 2·Why 3 스크립트, 최근·특별 경험 질문 틀, 정리 자료 3개(필러 총정리, 많이 쓸 수 있는 표현, 복문 덩어리 10개)가 왔어요. 이번 메일에는 선생님 녹음이 없어서, Why 2·3과 복문 10개는 제가 합성 음성으로 만들었어요(17\~19번 파일).
+
+- **Why 2·3, 경험 질문 틀:** Why 1 아래에 넣었어요.
+- **필러·표현·복문 자료:** 필러 부분 맨 아래에 넣었어요.
+- **7회차 연습 지시:** 한 구문은 한 단어처럼 한 호흡에, 강세는 의미상 강조할 곳 하나만, 필러는 최소 5개, 생각하는 동안 떠오르는 한국말을 영어로(what else.. / and then… / let me think… / the thing is…), 부사(so, very, really, just)를 많이.
+- **다음 진도:** 8회차 Why 2·3, 9회차 Where 1·2, 10회차 What Kind 1, 11회차 최근 경험, 12회차 특별 경험.
+
 ### 모의고사 전 1순위: 수업 녹음 따라하기 (12/13 선생님 피드백)
 
 선생님이 12/13 밤 메일에서 수업 때는 잘했는데 집에서 혼자 녹음할 때 강세·억양·리듬이 다시 어색해졌다고 하시면서, 12/12 수업 녹음을 보내주셨어요. 화요일 모의고사 전까지는 새 스크립트를 늘리기보다 수업 때 말하던 방식을 되찾는 데 시간을 쓰는 게 좋아요.
@@ -138,6 +147,51 @@ Dec 13, 2026 · @Hoon
 **핵심 표현:** one of my favorite ways to relax and unwind · which means I have to … · I’ve been under a lot of pressure · which is exactly what I need after a long day, you know?
 
 **수업 연습 질문(6회차):** 집에서 보내는 휴가, 일요일 하루, 독서 습관 질문에 Why 1과 Who·When 패턴을 붙여 답하기.
+
+## Why 2: Pass the Time (시간 보내기, 12/19 새 스크립트)
+
+쉐도잉: 17\_Why2\_Pass\_the\_Time\_예시 (보통속도/느린속도, 합성 음성. (주제)에 listening to music을 넣었어요)
+
+**한글** (선생님 한글 그대로)
+
+> 음, 나는 시간을 보내기에 정말 좋은 방법이라고 생각해서 (주제)를 즐겨. 특히 할 일이 없을 때 말이야. 그러니까 있잖아, 정말 아무 할 일도 없을 때가 있는데, 그럴 때면 보통 몇 시간씩 휴대폰만 넘겨 보게 되거든. 그건 정말 시간 낭비 같고, 그러는 게 싫어. 그래서 딱히 할 일이 없으면 대신 (주제)를 해. 내가 좋아하는 거기도 하고, 시간을 낭비하지 않으면서 재밌게 보낼 수 있으니까 정말 좋지.
+
+**영어** (선생님 원문)
+
+> Well, I usually enjoy (주제) because I think it’s one of the best ways to pass the time, especially when I have nothing to do. I mean, you know, there are times when I have absolutely nothing to do, and then I usually just scroll through my phone for hours, which is really a waste of time, and I don’t like that. So whenever I have nothing special to do, I just (주제동사) instead because it’s something that I like, and I can have fun without wasting my time, which is great.
+
+**핵심 표현:** one of the best ways to pass the time · there are times when … · scroll through my phone for hours · without wasting my time, which is great
+
+## Why 3: Can Enjoy It at Home (집에서 즐길 수 있어서, 12/19 새 스크립트)
+
+쉐도잉: 18\_Why3\_Can\_Enjoy\_It\_at\_Home\_예시 (보통속도/느린속도, 합성 음성. (주제)에 listening to music을 넣었어요)
+
+**한글** (선생님 한글 그대로)
+
+> 음, 내가 (주제)를 좋아하는 이유 중 하나는 집에서도 즐길 수 있다는 거야. 그게 참 좋아. 그러니까 솔직히 가끔은 그냥 나가기 싫을 때가 있잖아. 나가려면 샤워도 하고 옷도 갈아입고, 뭐 그런 준비를 해야 하니까. 그런데 집에서 (주제)를 하면 그런 걸 하나도 안 해도 돼서 좋아. 어디 가지 않고도 그냥 편하게 쉬면서 즐길 수 있거든. 응, 그래서 집에서 (주제)를 즐기는 걸 정말 좋아하는 것 같아.
+
+**영어** (선생님 원문)
+
+> Well, one of the reasons I like (주제) is that I can enjoy it at home, which is really nice. I mean, to be honest, sometimes I just don’t feel like going out because I have to get ready, like taking a shower, getting dressed, and you know, things like that. And the good thing is that when I (주제동사) at home, I don’t have to do any of those things, so I can just relax and enjoy (주제) without going anywhere, which is great. So yeah, I guess that’s why I really like enjoying (주제) at home.
+
+**핵심 표현:** one of the reasons I like … is that … · I just don’t feel like going out · and you know, things like that · without going anywhere
+
+### 최근 경험·특별 경험 질문: 육하원칙으로 말 돌리기 (12/19)
+
+**최근 경험** (선생님 한글과 원문)
+
+- &#91;최근에\]? 사실 (언제) 나 (주제) 했는데 좋았어. 왜냐하면 당연히 알다시피 내가 (주제) 좋아하니까 + 육하원칙 2패턴
+- Last time/Recently? Uh… I’m sure it was like.. (언제/구체적 시기) and I \[enjoyed (주제)/went to the (장소)\] \[alone/with my (누구)\] and it was good.. because as you know I like (주제) + 육하원칙 2패턴
+- 사실, 최근 들어서는 (주제) 못했어, 너무 바빠서. 근데 당연히 나 (주제) 좋아하긴 해 + 육하원칙 2패턴
+- Well, honestly, I didn’t have the chance to \[visit/go to\] the (장소) recently.. I’ve been too busy with everything.. uh but of course, I like to enjoy (주제) + 육하원칙 2패턴
+
+**특별 경험** (선생님 한글과 원문)
+
+- &#91;특별한\]? 나는 그런 경험은 없는 것 같아. 근데 그건 그렇고 (주제)해서 하는 얘긴데(speaking of), 알다시피 나 (주제) 좋아해 + 육하원칙 2패턴
+- 사실 공유할 만한 이야기가 없는 것 같아. 생각나는 게 없어. 근데 (주제) 할 때마다 항상 좋아서, 왜냐하면 당연히 나 (주제) 좋아하니까 + 육하원칙 2패턴
+- (특별한)? Uh… actually I don’t really have that kind of experience.. uh, no I don’t… but speaking of (주제/장소) by the way, as you know I like (주제) + 육하원칙 2패턴
+
+**콤보 연습(7회차):** 같은 주제로 3문제가 이어 나와요. 앞 답과 빈도·내용이 어긋나지 않게 하고, 같은 육하원칙 패턴을 한 번 더 쓸 때는 꼭 필요 없는 문장 1줄을 빼고, 단어 1\~2개를 바꾸고, as I told you earlier / like I said / as I mentioned before를 붙이세요.
 
 ## 롤플레이 만능 틀
 
@@ -450,6 +504,37 @@ AL은 한 답변에 2분 가까이 말을 이어가야 해서, 문장 사이가 
 - 기본 문법 주의: 동사원형과 동명사, 복수 -s
 
 **Sentence Practice 20문장**은 06번 선생님 녹음으로 매일 따라 하세요(연음 표시는 수업 자료 19쪽).
+
+### 12/19 정리 자료 3개
+
+**활용하기 좋은 복문 덩어리 10개** (쉐도잉: 19\_복문덩어리10개, 합성 음성. \[주제\]에 swimming, bike riding을 넣고 문장 사이에 따라 말할 틈을 두었어요)
+
+1. I’ve always preferred \[주제\] because I feel much more comfortable when I do it by myself. (지속된 선호 → 이유 → 혼자 하는 상황)
+2. One of the things I really like about \[주제\] is that I can just focus on what I’m doing without having to think about anything else. (좋아하는 점 → 집중할 수 있다는 설명)
+3. I don’t have to make plans with anybody or check if they’re free, so I can just do whatever I want whenever I want. (약속 조율 필요 없음 → 선택과 시간의 자유)
+4. We’ve been friends for almost 10 years, which means we know each other really well. (친구로 지낸 기간 → 서로를 잘 앎)
+5. We always have a good time together because we have pretty much the same taste in almost everything, which makes it really easy for us to enjoy things together. (즐거움 → 비슷한 취향 → 함께 즐기기 쉬움)
+6. When it comes to \[주제\], she’s just as into it as I am, which makes the whole experience so much more fun and enjoyable. (공통 관심 → 비슷한 열정 → 더 즐거운 경험)
+7. What I really like about this place is that I can go there whenever I want, especially when I need some time to relax. (장소의 장점 → 자유로운 방문 → 휴식이 필요할 때)
+8. Even though I’ve been there many times, I still enjoy going there because there’s always something new to see or do. (여러 번 방문 → 여전한 즐거움 → 새로운 볼거리)
+9. Whenever I have some free time, I usually go there because it’s one of those places where I can just relax and forget about everything else. (여유 시간 → 방문 이유 → 편히 쉬는 장소)
+10. I’ve been doing it for quite a long time, so I’ve gotten pretty used to it, which is probably why I feel much more comfortable doing it now. (오랜 활동 → 익숙해짐 → 지금의 편안함)
+
+선생님 말씀: 모든 빈칸에 같은 형태를 기계적으로 넣지 말고, 문장 구조에 맞는 명사나 동명사구(listening to music, going to concerts, cycling)를 넣으세요.
+
+**오픽 필러 총정리** (선생님 원문과 뜻)
+
+- **기본 필러와 답변 시작:** Um / Uh / Hmm (생각할 때) · Well (글쎄요) · You know (있잖아요) · I mean (제 말은) · Actually (사실은) · So (자, 그래서) · Let’s see (어디 보자) · Let me think for a second (잠깐 생각해 볼게요) · To be honest (솔직히) · The thing is (중요한 점은)
+- **의견과 설명:** Personally · For me · I think · I’d say · I guess · What I like about it is… · The best part is… · What I mean is… · Basically (핵심만 말하면) · To be more specific
+- **이유와 연결:** The main reason is that… · That’s because… · That’s why… · For example · Plus · On top of that · Another thing is that… · But · Compared with + 명사 · I used to…, but now…
+- **기억과 경험:** If I remember correctly · I don’t remember exactly, but… · Come to think of it · At first · Then · All of a sudden · Luckily · It turned out that… · In the end · Looking back · supposed to · end up \~ing
+- **막힐 때와 마무리:** How can I put this? · Let me rephrase that. · Anyway · Overall · That’s what I like most about it. · And things like that · Or something · That’s (pretty much) all I can think of right now. · That’s all I can say about (주제)
+
+**많이 쓸 수 있는 표현** (선생님 원문)
+
+- **서론:** You mean (주제)? / Are you asking me about (주제)? · Give me a few seconds to think · I don’t know enough about it / I’m not an expert in (주제) · I can’t remember the exact timing of it · Okay, this is a tricky question · I’ve never thought about it · I’ve got so much to say about this because I love (주제)
+- **본론:** As a matter of fact · In my case / If you ask me · Frankly speaking · In other words · For instance / Including · There are a lot of things/(장소)s/people · People like different things · What I’m trying to say is… / My point is… · Now that I think about it / When I think about it now
+- **결론:** That’s about it · That’s pretty much it for now · I guess that’s my answer · I think I said everything I wanted to say for this question · This is what happened to me
 
 ## 출퇴근 암기·쉐도잉 루틴
 
