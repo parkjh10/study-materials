@@ -7,6 +7,7 @@
 - [OPIc 암기·쉐도잉 듣기 세트](opic/shadowing/)
 - [OPIc 시험 연습: 최근·특별 경험·돌발 예상 질문](opic/exam-practice-questions.html)
 - [평창 켄싱턴 2박 3일 일정표](travel/pyeongchang-kensington-2n3d.html)
+- [푸꾸옥 4박 5일 일정표](travel/phuquoc-4n5d.html)
 
 | 폴더 | 파일 | 내용 | 기준일 |
 | --- | --- | --- | --- |
@@ -15,6 +16,7 @@
 | `opic/shadowing/` | `index.html`, `audio/` | 암기·쉐도잉 듣기 세트 (구간 반복, 속도 조절, 녹음 30개) | 2026-12-19 |
 | `opic/` | `exam-practice-questions.md` | 시험 연습용 예상 질문과 답변 (최근·특별 경험, 콤보, 돌발 주제 은행·레스토랑·기술) | 2026-12-20 |
 | `travel/` | `pyeongchang-kensington-2n3d.html` | 평창 켄싱턴 2박 3일 가족여행 일정표 (12/25~27, 일차별 일정·할 일) | 2026-12-20 |
+| `travel/` | `phuquoc-4n5d.html` | 푸꾸옥 4박 5일 가족여행 일정표 (12/31~1/4, 일차별 일정·할 일) | 2026-12-22 |
 
 ## 보는 법
 
