@@ -59,6 +59,22 @@ li.done h3 span{text-decoration:line-through}
 .todo b{display:block}
 .todo small{color:var(--sub);font-size:14px}
 .todo ol::before{display:none}
+.sum-map{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;margin:0 0 16px}
+.sum-map svg{width:100%;height:auto;display:block}
+.sum-map text{fill:var(--ink);font:600 13px "Noto Sans KR",system-ui,sans-serif}
+.sum-map .s{fill:var(--sub);font-weight:400;font-size:11.5px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin:6px 4px 2px}
+.legend i{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.sumtbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+.sumtbl th,.sumtbl td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.sumtbl th{font-size:13px;color:var(--sub);font-weight:500}
+.sumtbl tr:last-child td{border-bottom:0}
+.sumtbl td:nth-child(3){white-space:nowrap}
+.est{font-size:12px;color:var(--sub)}
+.daysum{display:grid;gap:10px;margin:0 0 16px}
+.daysum a{display:block;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:10px 12px;color:var(--ink);text-decoration:none}
+.daysum b{display:block;font-size:16px}
+.daysum span{font-size:14px;color:var(--sub)}
 @media(prefers-reduced-motion:reduce){.bar i{transition:none}}
 </style>
 </head>
@@ -125,7 +141,53 @@ const todo={id:'todo',tab:'할 일',title:'떠나기 전에 할 일',items:[
 ['스키부츠 챙기기',''],
 ['스키장갑 챙기기','']
 ]};
-const all=[...days,todo];
+const C1='#d9534a',C2='#2f7fc1',C3='#2e9e6a';
+const sum={id:'sum',tab:'한눈에',title:'한눈에 보기',html:`
+<div class="daysum">
+<a href="#day1" style="--c:${C1}"><b>12/25 금 · 진부와 호텔</b><span>송도 9:00 출발 → 진부 점심 → 체크인 → 애니멀팜 → 눈썰매장 → 포인포 라운지 → 진부 저녁</span></a>
+<a href="#day2" style="--c:${C2}"><b>12/26 토 · 강릉 하루</b><span>9:00 출발 → 오죽헌 → 초당 점심 → 메타버스 14:30 (예약 완료) → 중앙시장 → 펌프랠리 → 안목 → 진부 저녁</span></a>
+<a href="#day3" style="--c:${C3}"><b>12/27 일 · 월정사, 발왕산과 귀가</b><span>9:00 체크아웃 → 월정사·박물관 2곳 → 용평 발왕산 케이블카 → 알펜시아 → 오션700 사우나 → 송도</span></a>
+</div>
+<div class="sum-map" role="img" aria-label="켄싱턴호텔 평창을 가운데 두고 날짜별 이동 경로를 그린 그림. 서쪽 송도, 남쪽 진부 시내, 북쪽 월정사, 동쪽으로 용평·알펜시아를 지나 강릉.">
+<svg viewBox="0 0 640 400">
+<defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="context-stroke"/></marker></defs>
+<g fill="none" stroke-width="4" stroke-linecap="round">
+<path d="M40 230 C110 240 160 260 205 275" stroke="${C1}" marker-end="url(#ah)"/>
+<path d="M215 272 L222 212" stroke="${C1}" stroke-dasharray="2 7"/>
+<path d="M240 190 C300 150 420 150 545 190" stroke="${C2}" marker-end="url(#ah)"/>
+<path d="M545 215 C430 265 300 270 232 222" stroke="${C2}" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+<path d="M220 182 L222 92" stroke="${C3}" marker-end="url(#ah)"/>
+<path d="M238 85 C290 110 320 140 340 168" stroke="${C3}" marker-end="url(#ah)"/>
+<path d="M360 175 L395 135" stroke="${C3}" marker-end="url(#ah)"/>
+<path d="M390 138 C300 130 150 150 46 215" stroke="${C3}" stroke-dasharray="8 6" marker-end="url(#ah)"/>
+</g>
+<g>
+<circle cx="225" cy="200" r="17" fill="${C1}"/><text x="225" y="205" text-anchor="middle" style="fill:#fff;font-size:12px">숙소</text>
+<text x="204" y="166" text-anchor="end">켄싱턴호텔 평창</text><text class="s" x="204" y="182" text-anchor="end">애니멀팜 · 눈썰매장 · 포인포</text>
+<circle cx="30" cy="225" r="8" fill="var(--sub)"/><text x="16" y="255">송도</text><text class="s" x="16" y="271">약 225km · 2시간 40분~3시간</text>
+<circle cx="212" cy="285" r="8" fill="var(--sub)"/><text x="130" y="312">진부 시내</text><text class="s" x="130" y="328">점심·저녁 식당 · 약 5km · 10분</text>
+<circle cx="225" cy="78" r="8" fill="var(--sub)"/><text x="245" y="44">월정사 · 박물관 2곳</text><text class="s" x="245" y="60">차로 7분쯤</text>
+<circle cx="350" cy="180" r="8" fill="var(--sub)"/><text x="300" y="214" style="font-size:12.5px">용평 발왕산</text><text class="s" x="300" y="229">약 20km · 25분</text>
+<circle cx="400" cy="125" r="8" fill="var(--sub)"/><text x="412" y="112">알펜시아 · 오션700</text><text class="s" x="412" y="128">약 25km · 30분</text>
+<circle cx="560" cy="200" r="11" fill="${C2}"/><text x="490" y="290">강릉</text><text class="s" x="490" y="306">오죽헌·초당·중앙시장·안목</text><text class="s" x="490" y="322">약 55~60km · 50분~1시간</text>
+</g>
+</svg>
+<div class="legend"><span><i style="background:${C1}"></i>25일</span><span><i style="background:${C2}"></i>26일</span><span><i style="background:${C3}"></i>27일</span><span class="est">점선은 돌아오는 길</span></div>
+</div>
+<table class="sumtbl">
+<thead><tr><th>날짜</th><th>숙소에서 가는 곳</th><th>거리 · 차 시간</th></tr></thead>
+<tbody>
+<tr><td>25일</td><td>송도 → 숙소</td><td>약 225km · 2시간 40분~3시간<br><span class="est">추정</span></td></tr>
+<tr><td>25·26일</td><td>진부 시내 식당</td><td>약 5km · 10분<br><span class="est">추정</span></td></tr>
+<tr><td>26일</td><td>강릉 오죽헌</td><td>약 55km · 50분<br><span class="est">추정</span></td></tr>
+<tr><td>26일</td><td>강릉 중앙시장 · 안목</td><td>약 60km · 1시간<br><span class="est">추정</span></td></tr>
+<tr><td>27일</td><td>월정사 · 실록박물관 · 성보박물관</td><td>차로 7분쯤<br><span class="est">숙소 안내 기준</span></td></tr>
+<tr><td>27일</td><td>용평 발왕산 케이블카</td><td>약 20km · 25분<br><span class="est">추정</span></td></tr>
+<tr><td>27일</td><td>알펜시아 · 오션700</td><td>약 25km · 30분<br><span class="est">추정 · 용평에서 15분쯤</span></td></tr>
+<tr><td>27일</td><td>숙소 쪽 → 송도</td><td>약 225km · 3시간 넘게<br><span class="est">추정 · 일요일 오후</span></td></tr>
+</tbody></table>
+<p class="note">그림은 방향만 맞춘 개념도예요. 거리와 시간은 월정사만 숙소 안내에 나온 값이고 나머지는 추정치라, 출발 전에 지도 앱으로 확인해 주세요.</p>`};
+const all=[sum,...days,todo];
 let done={};try{done=JSON.parse(localStorage.getItem('pc-trip-done')||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem('pc-trip-done',JSON.stringify(done))}catch(e){}};
 const nav=document.getElementById('tabs'),view=document.getElementById('view');
@@ -133,6 +195,7 @@ nav.innerHTML=all.map(d=>`<button role="tab" id="tab-${d.id}" data-id="${d.id}">
 function render(id){
 const d=all.find(x=>x.id===id)||all[0];
 for(const b of nav.children)b.setAttribute('aria-selected',b.dataset.id===d.id);
+if(d.html){view.innerHTML=`<div class="dayhead"><h2>${d.title}</h2></div>`+d.html;return}
 if(d.items){
 view.innerHTML=`<div class="dayhead"><h2>${d.title}</h2><span class="prog" id="prog"></span></div><div class="bar"><i id="pbar"></i></div><div class="todo"><ol>${d.items.map((it,i)=>{const k=d.id+i;return `<li class="${done[k]?'done':''}"><label><input type="checkbox" data-k="${k}" ${done[k]?'checked':''}><span><b>${it[0]}</b><small>${it[1]}</small></span></label></li>`}).join('')}</ol></div><p class="note">체크한 내용은 이 기기에만 저장돼요.</p>`;
 }else{
@@ -147,9 +210,9 @@ document.getElementById('pbar').style.width=(n?c/n*100:0)+'%';
 }
 view.addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;save();e.target.closest('li').classList.toggle('done',e.target.checked);prog(all.find(x=>k.startsWith(x.id)))});
 nav.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;location.hash=b.dataset.id});
-const go=()=>render(location.hash.slice(1)||'day1');
+const go=()=>render(location.hash.slice(1)||'sum');
 addEventListener('hashchange',go);go();
-addEventListener('claude:export',e=>{e.detail.setRows('#view',all.flatMap(d=>(d.stops||d.items).map((s,i)=>d.stops?{일차:d.tab,시간:s.t,일정:s.n,장소:s.w,상세:Object.entries(s.r||{}).map(([a,b])=>a+': '+b.replace(/<[^>]+>/g,'')).join(' / '),완료:done[d.id+i]?'예':''}:{일차:d.tab,시간:'',일정:s[0],장소:'',상세:s[1].replace(/<[^>]+>/g,''),완료:done[d.id+i]?'예':''})))});
+addEventListener('claude:export',e=>{e.detail.setRows('#view',all.filter(d=>!d.html).flatMap(d=>(d.stops||d.items).map((s,i)=>d.stops?{일차:d.tab,시간:s.t,일정:s.n,장소:s.w,상세:Object.entries(s.r||{}).map(([a,b])=>a+': '+b.replace(/<[^>]+>/g,'')).join(' / '),완료:done[d.id+i]?'예':''}:{일차:d.tab,시간:'',일정:s[0],장소:'',상세:s[1].replace(/<[^>]+>/g,''),완료:done[d.id+i]?'예':''})))});
 }
 </script>
 </body>
