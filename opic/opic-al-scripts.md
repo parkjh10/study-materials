@@ -27,6 +27,27 @@ Dec 13, 2026 · @Hoon
 - **7회차 연습 지시:** 한 구문은 한 단어처럼 한 호흡에, 강세는 의미상 강조할 곳 하나만, 필러는 최소 5개, 생각하는 동안 떠오르는 한국말을 영어로(what else.. / and then… / let me think… / the thing is…), 부사(so, very, really, just)를 많이.
 - **다음 진도:** 8회차 Why 2·3, 9회차 Where 1·2, 10회차 What Kind 1, 11회차 최근 경험, 12회차 특별 경험.
 
+### 12/22 업데이트: 8회차 새 자료
+
+12/22 8회차 수업 메일로 기능 필러 정리, 12/20 모의고사 주제 정리, 습관·취미 핵심 예문이 왔어요. 12/21과 12/22 아침에는 2분 말하기 2개(게임 산업, 콘서트 티켓 롤플레이)가 왔어요. 이번에도 선생님 녹음은 없어서 음성은 모두 합성 음성이에요(20\~25번 파일).
+
+- **필러·복문 암기:** 듣기 페이지에 별도 탭을 만들었어요. 기능 필러, 복문 10개, 필러 잇기, 필러 총정리, 많이 쓰는 표현, 습관·취미 예문이 한글 뜻과 같이 있어요.
+- **2분 말하기 2개:** 대중교통 아래에 넣었어요.
+- **8회차 연습 지시:** 1.5\~2문장을 한 단어처럼 주르륵, 강조는 한두 곳만 느리게(한국어로 말해 보며 감정 표현 찾기), 배운 육하원칙 패턴을 수시로 연습해서 녹음 파일을 메일로 보내기.
+- **주제별 답변에 꼭 넣을 것:** 공통 복문 덩어리, 주제별 동사 3개와 명사 3개, 구체적인 행동 2개, 그 활동에서 느끼는 감정과 효과.
+- **다음 진도:** 9회차 When 3·Why 2·3, 10회차 Where 1·2, 11회차 What Kind 1, 12회차 최근 경험·특별 경험.
+
+**12/20 모의고사에 나온 주제 (선생님 정리)**
+
+- 경험·장소·이슈 질문은 익숙한 주제·활동·취미·장소로 바꿔서 답하기
+- 어디 사는지, 지금 사는 집 묘사, 가장 좋아하는 방
+- 주로 집에서 하는 일: 음악 듣기 (whenever I have free time + alone)
+- 최근에 집에서 있었던 특별한 경험: 음악 듣기로 최근경험 (지난주에 딸과 함께 + whenever I have free time 재사용 + Unwind)
+- 요즘 사람들이 사는 곳 묘사(장소묘사), 거주지 과거비교(과거비교), 어렸을 때 살던 집의 기억(특별경험)
+- 롤플레이: 친구가 최근에 산 MP3에 대해 질문하기, 친구에게 문제 대안 제시, 관련 경험
+- 14번: 지정학적으로 가까운 나라의 역사·정치·문화 설명 / 15번: 과거와 현재 그 나라와 우리나라 관계 변화
+- 답변 공식: 최근경험은 최근에 한 적 있어 + 원래 (주제) 좋아해 / 특별경험은 그런 경험 없어 + 그런데 (주제) 좋아해 / 과거비교는 예전보다 훨씬 좋아졌다(현재완료+비교급) + 테크놀로지·시스템 발전 덕분
+
 ### 모의고사 전 1순위: 수업 녹음 따라하기 (12/13 선생님 피드백)
 
 선생님이 12/13 밤 메일에서 수업 때는 잘했는데 집에서 혼자 녹음할 때 강세·억양·리듬이 다시 어색해졌다고 하시면서, 12/12 수업 녹음을 보내주셨어요. 화요일 모의고사 전까지는 새 스크립트를 늘리기보다 수업 때 말하던 방식을 되찾는 데 시간을 쓰는 게 좋아요.
@@ -463,6 +484,108 @@ Dec 13, 2026 · @Hoon
 
 **녹음 자가 점검(선생님):** 스크립트를 가리고 말한 뒤, 두 번째 녹음은 실제로 타 본 버스나 지하철 경로로 바꿔 말해 보기.
 
+### 산업: 한국 게임 산업이 성장한 이유 (12/21)
+
+쉐도잉: 24\_2분말하기\_게임산업 (보통속도/느린속도, 합성 음성)
+
+**한글** (선생님 한글이 없어서 제가 번역했어요)
+
+> 너희 나라에서 시간이 지나며 성장한 산업 하나를 골라 봐. 초창기엔 어땠고, 무엇이 성장에 도움이 됐다고 생각해? 산업이 어떻게 변했는지 구체적인 예를 들어 줘.
+>
+> 음, 나는 한국의 게임 산업을 고를게. 게임이 성장한 이유 하나는 방과 후에 사람들이 함께 할 수 있는 거였기 때문인 것 같아. 학교 근처에 PC방이 있었는데, 금요일 오후마다 그 앞을 지나가던 게 기억나. 안이 꽉 차서 길에서도 사람들이 웃고 친구들을 부르는 소리가 들렸어. 그게 제일 기억에 남아.
+>
+> 나중에는 사람들이 직접 안 할 때도 게임을 보는 걸 보게 됐어. 나보다 나이 많은 사촌이 친구들을 불러서 대회를 같이 보곤 했는데, 처음엔 좀 이상하다고 생각했어. 그런데 한 팀이 역전했을 때 다들 얼마나 신나 하는지 보고 나니 이해가 됐어. 접전인 농구 경기를 보는 거랑 많이 비슷했거든.
+>
+> 지금은 경기가 지구 반대편에서 열려도 폰으로 한국 팀 경기를 생중계로 볼 수 있어. 누가 영어 자막 달린 짧은 영상을 보내 줘서 게임에 빠진 친구들도 봤어. 내가 기억하는 동네 PC방이랑은 엄청 달라졌지.
+>
+> 그래서 응, 친구들이랑 같이 하는 게 사람들의 관심을 끌었고, 스트리밍이 그 관심을 훨씬 더 많은 사람과 나눌 수 있게 해 준 것 같아. 할 시간이 없어도 사람들이 계속 관심을 두는 이유를 알겠어.
+
+**영어** (선생님 원문)
+
+> Choose an industry in your country that has grown over time. What was it like in its earlier days, and what do you think helped it grow? Give a specific example of how the industry has changed.
+>
+> Well, I’d go with the gaming industry in Korea. I think one reason it grew is that gaming became something people could do together after school. There was a PC café near my school, and I remember walking past it on Friday afternoons. The whole room would be packed, and you could hear people laughing and calling out to their friends from the sidewalk. That’s what I remember most about it.
+>
+> Later on, I started seeing people watch games even when they weren’t playing. My older cousin used to invite friends over to watch tournaments, and I thought that was a little weird at first. But once I saw how excited everyone got when a team pulled off a comeback, it made sense. It felt a lot like watching a close basketball game.
+>
+> Now I can watch a Korean team play live on my phone, even if the event is happening halfway around the world. I’ve also watched friends get into games after someone sent them a short clip with English subtitles. That’s a big change from the local PC café I remember.
+>
+> So, yeah, I’d say playing with friends helped get people interested, and streaming gave them a way to share that interest with a much larger audience. I can see why people stick around even when they don’t have time to play.
+
+**흐름:** 한국 게임 → 꽉 찬 PC방 → 대회 관람 → 생중계 → 더 넓은 관객 (20초/35초/45초/20초)
+
+**발음:** R/L 구분. room ↔ local, right ↔ light, really 안의 /ɹ/와 /l/. 강세는 exCIted, COMEback. The whole ROOM would be PACKED ↗ | and you could hear people LAUGHing and calling‿OUT to their FRIENDS from the SIDEwalk ↘.
+
+**핵심 표현:** Well, I’d go with … · Later on, … · At first, … · So, yeah, I’d say …
+
+### 롤플레이: 콘서트 티켓 문의 (12/22)
+
+쉐도잉: 25\_롤플레이\_콘서트티켓문의 (보통속도/느린속도, 합성 음성)
+
+**한글** (선생님 한글이 없어서 제가 번역했어요)
+
+> 콘서트 티켓 두 장을 사고 싶어. 매표소에 연락해서 남은 좌석, 총비용, 티켓 받는 방법에 대해 서너 가지 질문을 해 봐.
+>
+> 안녕하세요, 이번 토요일 콘서트 때문에 전화했어요. 친구랑 몇 주 동안 기대하고 있었는데, 티켓 두 장을 사고 싶어요. 오늘 아침에 좌석 배치도를 봤는데, 어느 자리가 아직 남았는지 모르겠더라고요.
+>
+> 아래층에 붙어 있는 자리 두 개 있나요? 가운데쯤, 열에서 열다섯 줄 뒤면 좋겠어요. 친구가 작년에 거기서 공연을 봤는데 그 구역 소리가 정말 좋았대요. 아, 13열에 두 자리가 있다고요? 좋네요.
+>
+> 그 두 자리 합쳐서 수수료까지 포함하면 얼마예요? 총 100달러 정도로 생각하고 있었거든요. 아, 두 장에 96달러요? 예산 안이네요. 앞줄 가격 보고 좀 걱정했는데, 이 자리가 아직 남아 있어서 다행이에요.
+>
+> 마지막으로 하나만요. 티켓을 폰으로 받을 수 있나요? 저녁 먹고 바로 갈 거라서 입구로 바로 갈 수 있으면 좋겠어요. 아, 이메일로 오고 입구에서 보여 주면 된다고요? 완벽해요. 오는 대로 바로 폰에 저장할게요. 그 두 자리로 예약 진행해 주세요. 자세히 알려 주셔서 감사해요!
+
+**영어** (선생님 원문)
+
+> You’d like to buy two tickets to a concert. Contact the ticket office and ask three or four questions about the available seats, the total cost, and how to get your tickets.
+>
+> Hi, I’m calling about the concert this Saturday. A friend and I have been looking forward to it for weeks, and I’d like to buy two tickets. I looked at the seating chart this morning, but I couldn’t tell which seats were still open.
+>
+> Do you have two seats together in the lower section? We’d love to sit somewhere near the middle, maybe ten or fifteen rows back. My friend went to a show there last year and said the sound was great in that section. Oh, there are two seats in row thirteen? That sounds great.
+>
+> How much would those two seats cost altogether, including any fees? We were hoping to spend around a hundred dollars total. Okay, ninety-six for both? That’s within our budget. I was a little worried when I saw how much the front rows cost, so I’m glad these are still available.
+>
+> One last thing. Can we get the tickets on our phones? We’ll be coming straight from dinner, so it would be great if we could go right to the entrance. Oh, they’ll come by email, and we can show them at the door? Perfect. I’ll save them to my phone as soon as they come through. Let’s go ahead and book those two seats. Thanks for walking me through it!
+
+**흐름:** 티켓 두 장 → 붙은 자리 → 13열 → 수수료 포함 총액 → 모바일 티켓 → 예약 (20초/35초/30초/35초). 질문 뒤 잠깐 멈췄다가 답을 들은 것처럼 반응하기.
+
+**발음:** TH. 무성 /θ/(thirteen, both, through), 유성 /ð/(these, those, together). 강세는 toGETHer. How much would those two SEATS cost‿altoGETHer ↗ | including‿any FEES ↘?
+
+**핵심 표현:** I’m calling about … · Oh, …? That sounds great. · One last thing. · Let’s go ahead and …
+
+### 은행: 예전과 지금 (12/23)
+
+쉐도잉: 26\_2분말하기\_은행\_예전과지금\_선생님녹음.m4a (선생님 녹음), 26\_2분말하기\_은행\_느린속도\_TTS.mp3 (합성 음성)
+
+**한글** (선생님 한글이 없어서 제가 번역했어요)
+
+> 어렸을 때 사람들이 은행을 어떻게 이용했는지 생각해 봐. 어떤 일로 은행에 갔고, 요즘은 같은 일을 어떻게 처리해? 네 경험에서 구체적인 예를 들어 줘.
+>
+> 음, 은행 일 보는 게 내가 어렸을 때보다 훨씬 쉬워졌어. 그때는 공과금 하나 내는 것도 은행에 직접 가야 했거든. 어느 금요일 방과 후에 엄마랑 동네 지점에 갔던 게 기억나. 번호표를 뽑고 거의 30분을 기다렸어. 정작 납부는 2분쯤 걸렸으니까, 어린 마음에도 참 번거롭다고 생각했어.
+>
+> 요즘은 은행 일을 거의 다 폰으로 해. 집에서 나가지 않고 공과금을 내고, 잔액을 확인하고, 친구한테 돈도 보낼 수 있어. 매달 나가는 요금은 자동이체를 걸어 둬서 납부일을 일일이 챙길 필요도 없어.
+>
+> 은행에 직접 가는 것도 더 편해졌어. 지난가을에 동네 지점에서 하는 짧은 투자 세미나에 신청했거든. 어차피 가는 김에 적금 통장도 만들고 다가오는 여행 때문에 환전도 하기로 했어. 네이버로 점심시간 예약을 잡고, 세미나 전에 일반 대기 줄 없이 두 가지를 다 처리했어. 한 번 가서 다 끝내니까 기분이 좋더라.
+>
+> 그래서 응, 대부분은 온라인 뱅킹 덕분에 은행에 갈 일이 없어. 그리고 꼭 가야 할 때는 미리 예약하면 하루 일정에 맞춰 넣을 수 있어.
+
+**영어** (선생님 원문)
+
+> Think about how people used banks when you were growing up. What kinds of things did they go to the bank to do, and how do people handle those same tasks today? Give a specific example from your own experience.
+>
+> Well, banking is a lot easier now than it was when I was growing up. Back then, even paying a bill meant going to the bank in person. I remember going to the local branch with my mom one Friday after school. We took a number and waited almost half an hour. The payment itself took about two minutes, so even as a kid, I thought the whole thing was a hassle.
+>
+> These days, I do most of my banking on my phone. I can pay bills, check my balance, and send money to friends without leaving home. I’ve also set up automatic payments for my regular bills, so I don’t have to keep track of every due date.
+>
+> Even going to the bank has gotten easier. Last fall, I signed up for a short investment seminar at my local branch. Since I was already going, I figured I’d open a savings account and exchange some money for an upcoming trip. I booked a lunchtime appointment through Naver and took care of both before the seminar without waiting in the regular line. It felt good to get everything done in one visit.
+>
+> So, yeah, online banking saves me a trip most of the time. And when I do need to go in, booking ahead lets me fit it into my day.
+
+**흐름:** 엄마랑 은행 → 번호표 → 긴 대기 → 온라인 뱅킹 → 투자 세미나 → 적금 개설·환전 → 네이버 예약 (30초/30초/45초/15초). 12/20 모의고사 노트의 과거비교 공식과 같은 유형이에요.
+
+**발음:** 밝은 L은 line, local의 첫소리(혀끝을 잇몸에 대고 바로 모음으로), 어두운 L은 bill, fall의 끝소리(혀 뒤쪽을 살짝 들어 올림). pay‿a bill → wait‿in line을 번갈아. 강세 SAVings, upCOMing. Back THEN ↗ | even paying‿a BILL meant going to the BANK‿in PERson ↘.
+
+**핵심 표현:** Back then, … · These days, … · Since I was already going, I figured I’d … · So, yeah, …
+
 ## 필러, 자주 쓰는 표현, 발음
 
 AL은 한 답변에 2분 가까이 말을 이어가야 해서, 문장 사이가 비면 앞 단어를 늘리고 필러로 채우라는 게 선생님 지시예요. 아래는 수업 자료 29\~30쪽, 80\~83쪽 목록이에요.
@@ -535,6 +658,24 @@ AL은 한 답변에 2분 가까이 말을 이어가야 해서, 문장 사이가 
 - **서론:** You mean (주제)? / Are you asking me about (주제)? · Give me a few seconds to think · I don’t know enough about it / I’m not an expert in (주제) · I can’t remember the exact timing of it · Okay, this is a tricky question · I’ve never thought about it · I’ve got so much to say about this because I love (주제)
 - **본론:** As a matter of fact · In my case / If you ask me · Frankly speaking · In other words · For instance / Including · There are a lot of things/(장소)s/people · People like different things · What I’m trying to say is… / My point is… · Now that I think about it / When I think about it now
 - **결론:** That’s about it · That’s pretty much it for now · I guess that’s my answer · I think I said everything I wanted to say for this question · This is what happened to me
+
+### 12/22 8회차 기능 필러
+
+듣기 페이지의 "필러·복문 암기" 탭에서 한글 뜻을 보고 말해 보고, 외운 것은 체크할 수 있어요. 따라 말하기 음성은 20번 파일이에요. 한글 뜻은 제가 붙였어요.
+
+- **다양한·복문형 필러:** What I mean is that … (제 말은 \~라는 거예요) · What I’m saying is that … (제가 하고 싶은 말은 \~라는 거예요)
+- **생각할 시간이 필요할 때:** Let me think. (생각 좀 해 볼게요) · Let me see. (어디 보자) · That’s a good question. (좋은 질문이네요) · I’d have to say… (굳이 말하자면)
+- **구체적인 설명을 추가할 때:** To give you an example, (예를 하나 들자면) · One thing that comes to mind is… (딱 떠오르는 건) · What I mean is… (제 말은) · More specifically, (좀 더 구체적으로 말하면)
+- **기억을 떠올릴 때:** As far as I can remember, (제가 기억하기로는) · Now that I think about it, (지금 생각해 보니) · If I remember correctly, (제 기억이 맞다면)
+- **말을 수정할 때:** Actually, what I meant was… (사실 제가 하려던 말은) · Or rather, (아니, 그러니까) · Let me put it another way. (다르게 말해 볼게요)
+
+### 12/22 습관·취미 핵심 예문 (동사원형·동명사, 단복수·관사, 장소 전치사)
+
+따라 말하기 음성: 23번 파일 (/ 로 나뉜 말은 첫 번째만 읽었어요)
+
+- **동사원형 · -ing · to:** I usually watch movies / listen to music / read books. · I enjoy watching movies / listening to music / reading. · I often go jogging / hiking / camping / cycling. · I plan to see a movie / go to a concert / take a trip. · I can cook / work out / watch movies at home. · I relax by taking a walk / listening to music.
+- **단수·복수·관사:** I watch a movie every Friday. ↔ I like watching movies. · I go for a walk after dinner every day. ↔ I often go for walks after dinner. · I ride a bike to work. ↔ My friends and I ride bikes along the river. · I usually go to a park near my house. ↔ I like visiting different parks. · I went to the mall with a friend. ↔ with friends. · 처음 말할 때 a café, 다시 말할 때 The café. · 자주 가는 곳 the park / the gym. · 무관사 at home / at work / at school.
+- **장소 전치사:** I meet my friends at the park. · I watch movies in my room. · I go for walks in the park / on the beach. · I ride my bike along the river. · We spend the day at the beach. · We swim in the ocean / lake / pool.
 
 ## 출퇴근 암기·쉐도잉 루틴
 

@@ -12,8 +12,8 @@
 | 폴더 | 파일 | 내용 | 기준일 |
 | --- | --- | --- | --- |
 | `gyodae/` | `2027-gyodae-jeongsi-summary.html` | 2027 교대 정시 지원 요약 (점수·가능선 차이, 지원 조합, 서류, 일정, 면접 연습) | 2026-12-19 |
-| `opic/` | `opic-al-scripts.md` | OPIc AL 암기 스크립트 (Who/When/Why, 롤플레이 틀, 2분 말하기, 필러, 루틴) | 2026-12-19 수업 자료까지 |
-| `opic/shadowing/` | `index.html`, `audio/` | 암기·쉐도잉 듣기 세트 (구간 반복, 속도 조절, 녹음 30개) | 2026-12-19 |
+| `opic/` | `opic-al-scripts.md` | OPIc AL 암기 스크립트 (Who/When/Why, 롤플레이 틀, 2분 말하기, 필러, 루틴) | 2026-12-23 수업 자료까지 |
+| `opic/shadowing/` | `index.html`, `audio/` | 암기·쉐도잉 듣기 세트 (구간 반복, 속도 조절, 녹음 40개) | 2026-12-23 |
 | `opic/` | `exam-practice-questions.md` | 시험 연습용 예상 질문과 답변 (최근·특별 경험, 콤보, 돌발 주제 은행·레스토랑·기술) | 2026-12-20 |
 | `travel/` | `pyeongchang-kensington-2n3d.html` | 평창 켄싱턴 2박 3일 가족여행 일정표 (12/25~27, 일차별 일정·할 일) | 2026-12-20 |
 | `travel/` | `phuquoc-4n5d.html` | 푸꾸옥 4박 5일 가족여행 일정표 (12/31~1/4, 일차별 일정·할 일) | 2026-12-22 |
