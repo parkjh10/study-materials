@@ -72,6 +72,10 @@ li.done h3 span{text-decoration:line-through}
 .sumtbl td:nth-child(3){white-space:nowrap}
 .est{font-size:12px;color:var(--sub)}
 .daysum{display:grid;gap:10px;margin:0 0 16px}
+.alert{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:12px;padding:10px 12px;margin:0 0 16px;font-size:15px}
+.alert b{display:block;margin-bottom:4px}
+.alert ul{margin:0;padding-left:18px}
+.alert li{margin:2px 0}
 .daysum a{display:block;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:10px 12px;color:var(--ink);text-decoration:none}
 .daysum b{display:block;font-size:16px}
 .daysum span{font-size:14px;color:var(--sub)}
@@ -143,6 +147,13 @@ const todo={id:'todo',tab:'할 일',title:'떠나기 전에 할 일',items:[
 ]};
 const C1='#d9534a',C2='#2f7fc1',C3='#2e9e6a';
 const sum={id:'sum',tab:'한눈에',title:'한눈에 보기',html:`
+<div class="alert"><b>출발 전 체크 (12/23 뉴스 기준)</b><ul>
+<li><b style="display:inline">날씨:</b> 25일 강원은 눈 예보 없음, 오후부터 추워져요. 26일 강원 내륙·산지 아침 영하 15도 안팎, 낮에도 영하. 27일 아침 영하 10도 안팎</li>
+<li><b style="display:inline">27일 귀갓길:</b> 27일 오후부터 강원 내륙·산지에 눈 소식이 있어요. 출발 전 예보 다시 보기</li>
+<li><b style="display:inline">25일 교통:</b> 올해 전망은 아직 못 찾았어요. 예전 성탄절엔 오전부터 지방 방향이 막히고 정오쯤 가장 붐볐어요. 영동고속도로는 3시간 넘게 잡기</li>
+<li><b style="display:inline">25일 저녁 식당:</b> 평창우리한우타운·쌀국수&커피 모두 성탄절 영업 정보가 온라인에 없어요. 전화 확인</li>
+<li><b style="display:inline">챙길 것:</b> 핫팩, 두꺼운 장갑·모자, 발왕산 정상용 방한화</li>
+</ul></div>
 <div class="daysum">
 <a href="#day1" style="--c:${C1}"><b>12/25 금 · 진부와 호텔</b><span>송도 9:00 출발 → 진부 점심 → 체크인 → 애니멀팜 → 눈썰매장 → 포인포 라운지 → 진부 저녁</span></a>
 <a href="#day2" style="--c:${C2}"><b>12/26 토 · 강릉 하루</b><span>9:00 출발 → 오죽헌 → 초당 점심 → 메타버스 14:30 (예약 완료) → 중앙시장 → 펌프랠리 → 안목 → 진부 저녁</span></a>
