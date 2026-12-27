@@ -222,7 +222,15 @@ const sum={id:'sum',tab:'한눈에',title:'한눈에 보기',html:`
 <tr><td>1/4</td><td>숙소 → 공항</td><td>32km · 호텔 셔틀<br><span class="est">시간은 전날 안내문</span></td></tr>
 </tbody></table>
 <p class="note">그림은 방향만 맞춘 개념도예요. 공항 거리만 호텔 안내 값이고 나머지는 추정치라, 출발 전에 지도 앱으로 확인해 주세요.</p>`};
-const all=[sum,...days,extra,todo];
+const cost={id:'cost',tab:'비용정산',title:'비용정산',html:`
+<table class="sumtbl">
+<thead><tr><th>항목</th><th>내용</th><th>금액</th></tr></thead>
+<tbody>
+<tr><td>호텔 (윈덤 그랜드)</td><td>4박 · 디럭스 가든뷰 트윈</td><td>원본 페이지에서 확인</td></tr>
+<tr><td>수상택시</td><td>사전 예약</td><td>미정</td></tr>
+<tr><td>빈원더스 콤보</td><td>사전 예약</td><td>미정</td></tr>
+</tbody></table>`};
+const all=[sum,...days,extra,cost,todo];
 let done={};try{done=JSON.parse(localStorage.getItem('pq-trip-done')||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem('pq-trip-done',JSON.stringify(done))}catch(e){}};
 const nav=document.getElementById('tabs'),view=document.getElementById('view');
